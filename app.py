@@ -7,7 +7,7 @@ import joblib
 # Load trained model
 # ---------------------------------------------
 
-MODEL_PATH = r"C:\Users\kamth\NHANES\bio_age_model.pkl"
+MODEL_PATH = r"bio_age_model.pkl"
 
 st.set_page_config(page_title="Biological Age Calculator", layout="wide")
 st.title("🧬 NHANES-Based Biological Age Calculator")
@@ -128,3 +128,4 @@ if submitted:
         st.success("🟢 **Younger biological age!**")
 
     st.caption("This is a research tool, not for clinical diagnosis.")
+
